@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a3c14,100:35702b&height=160&section=header&text=Raka%20Alfarezi&fontSize=42&fontColor=fcfcfa&fontAlignY=38&desc=Frontend%20Developer%20%C2%B7%20UI%2FUX%20Designer%20%C2%B7%20Karawang%2C%20Indonesia&descSize=15&descAlignY=58" width="100%" alt="Raka Alfarezi"/>
+<img width="712" height="224" alt="image" src="https://github.com/user-attachments/assets/bf9df951-ebfb-465b-a5eb-577d4dd99d85" />
+
 
 <a href="https://underflow.web.id"><img src="https://img.shields.io/badge/Underflow-live-35702b?style=flat-square&logo=googlechrome&logoColor=white" alt="Underflow live"/></a>
 <a href="https://www.linkedin.com/in/raka-alfarezi-14219b280/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
