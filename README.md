@@ -1,8 +1,5 @@
 <div align="center">
 
-<img width="712" height="224" alt="image" src="https://github.com/user-attachments/assets/bf9df951-ebfb-465b-a5eb-577d4dd99d85" />
-
-
 <a href="https://underflow.web.id"><img src="https://img.shields.io/badge/Underflow-live-35702b?style=flat-square&logo=googlechrome&logoColor=white" alt="Underflow live"/></a>
 <a href="https://www.linkedin.com/in/raka-alfarezi-14219b280/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:rakaalfarezi1@gmail.com"><img src="https://img.shields.io/badge/Email-rakaalfarezi1%40gmail.com-1a3c14?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
