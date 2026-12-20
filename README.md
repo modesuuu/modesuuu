@@ -12,7 +12,6 @@ Informatics student at Horizon University and co-founder of **[Underflow](https:
 
 - Building in public: product UI, design systems, and scroll-driven landing pages
 - Design taste: cream ground, one green accent, restraint over decoration
-- Currently looking for a **paid frontend or UI/UX internship**, remote or Jakarta/Bandung
 
 ### Featured work
 
